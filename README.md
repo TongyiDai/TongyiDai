@@ -7,6 +7,12 @@
   <img src="./assets/profile-mission-practice-bilingual-v3.png" alt="使命愿景价值观：让工作既有价值，又有意思；激发人才潜能，推动组织增长" width="100%" />
 </p>
 
+## 2026 年度文章｜Year in Review
+
+**[2026 回顾：一个文科生折腾 AI 的一年](https://github.com/TongyiDai/ai-field-notes)**
+
+从窝囊费计算器，到去仓库上了三天班。折腾一年后，我最想弄清楚的是：个人提效了，组织呢？
+
 ## 精选项目｜Featured Projects
 > 希望对你也有所帮助。
 
