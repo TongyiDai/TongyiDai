@@ -7,11 +7,9 @@
   <img src="./assets/profile-mission-practice-bilingual-v3.png" alt="使命愿景价值观：让工作既有价值，又有意思；激发人才潜能，推动组织增长" width="100%" />
 </p>
 
-## 年度回顾
+## 年度回顾｜Year in Review
 
-**[2026 回顾：一个文科生折腾 AI 的一年](https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh)**（飞书原文） · [GitHub 镜像](https://github.com/TongyiDai/ai-field-notes)
-
-这一年，我用 AI 做了个「窝囊费计算器」，试着用它整理绩效面谈材料、追踪公开招聘趋势，也跟 HR 同事去仓库上了三天班。折腾到年底，我最想弄明白的是：一个人干活快了，怎么才能让整个团队也受益？
+[2026 回顾：一个文科生折腾 AI 的一年](https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh)
 
 ## 精选项目｜Featured Projects
 > 希望对你也有所帮助。
